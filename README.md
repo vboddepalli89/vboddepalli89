@@ -46,7 +46,7 @@ UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction 
 | 2026 | Defining the growth stages of mungbean using the BBCH scale | *Agronomy Journal* | ✅ [Published](https://doi.org/10.1002/agj2.70448) |
 | 2026 | WeedNet: a foundation model-based AI approach for weed species identification | *Nature Communications* | ✅ [Published](https://doi.org/10.1038/s41467-026-78044-4) |
 | 2026 | Neural 3D reconstruction & immersive VR visualization of row crops | *Smart Agricultural Technology* | ✅ [Published](https://doi.org/10.1016/j.atech.2026.102024) |
-| 2026 | Technological advances in mungbean milling, processing and utilization | *Legume Science* | ✅ Published |
+| 2026 | Technological advances in mungbean milling, processing and utilization | *Legume Science* | ✅ [Published](https://doi.org/10.1002/leg3.70104) |
 | 2026 | Image-based HTP enables genetic analyses of pod traits in mungbean | *G3: Genes\|Genomes\|Genetics* | ✅ [Published](https://doi.org/10.1093/g3journal/jkag106) |
 | 2026 | GWAS resolves a chromosome 7 pigmentation hotspot into two independent loci in mungbean | *The Plant Genome* | 🔄 Under revision |
 | 2026 | UAV-based HTP for genetic dissection & genomic prediction of seedling vigor in mungbean | *The Plant Phenome Journal* | 🔄 Under revision |
