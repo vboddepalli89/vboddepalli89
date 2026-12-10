@@ -34,8 +34,8 @@ UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction 
 > **"UAV-based high-throughput phenotyping enables genetic dissection and genomic prediction of early seedling vigor in mungbean"**
 > *The Plant Phenome Journal*, under revision · [preprint](https://doi.org/10.22541/essoar.15005308/v1)
 
-### 🌸 [Mungbean Color GWAS](https://github.com/vboddepalli89/mungbean-color-gwas)
-R, GEMMA and Python code for GWAS, conditional and multivariate analyses, and LD and haplotype analysis of seven pigmentation and pod traits.
+### 🌸 Mungbean Color GWAS
+GWAS, conditional and multivariate analyses, and LD and haplotype analysis of seven pigmentation and pod traits. Code will be released on publication.
 > **"Genome-wide association mapping resolves a chromosome 7 pigmentation hotspot into two genetically independent loci in mungbean"**
 > *The Plant Genome*, under revision
 
