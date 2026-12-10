@@ -1,4 +1,4 @@
-# Hi, I'm Venkata Naresh Boddepalli 👋🌱
+# Hi, I'm Dr. Venkata Naresh Boddepalli 👋🌱
 
 **Plant Breeder | Quantitative Genetics | GWAS, Genomic Prediction & Phenomics | Mungbean Improvement**
 
@@ -34,7 +34,7 @@ UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction 
 > **"UAV-based high-throughput phenotyping enables genetic dissection and genomic prediction of early seedling vigor in mungbean"**
 > *The Plant Phenome Journal*, under revision · [preprint](https://doi.org/10.22541/essoar.15005308/v1)
 
-### 🌸 Mungbean Color GWAS
+### 🌸 Mungbean morphological pigmentation GWAS
 GWAS, conditional and multivariate analyses, and LD and haplotype analysis of seven pigmentation and pod traits. Code will be released on publication.
 > **"Genome-wide association mapping resolves a chromosome 7 pigmentation hotspot into two genetically independent loci in mungbean"**
 > *The Plant Genome*, under revision · [preprint](https://doi.org/10.22541/essoar.15007963/v1)
@@ -53,9 +53,9 @@ GWAS, conditional and multivariate analyses, and LD and haplotype analysis of se
 | 2026 | Neural 3D reconstruction & immersive VR visualization of row crops | *Smart Agricultural Technology* | ✅ [Published](https://doi.org/10.1016/j.atech.2026.102024) |
 | 2026 | Technological advances in mungbean milling, processing and utilization | *Legume Science* | ✅ [Published](https://doi.org/10.1002/leg3.70104) |
 | 2026 | Image-based HTP enables genetic analyses of pod traits in mungbean | *G3: Genes\|Genomes\|Genetics* | ✅ [Published](https://doi.org/10.1093/g3journal/jkag106) |
-| 2026 | GWAS resolves a chromosome 7 pigmentation hotspot into two independent loci in mungbean | *The Plant Genome* | 🔄 Under revision |
-| 2026 | UAV-based HTP for genetic dissection & genomic prediction of seedling vigor in mungbean | *The Plant Phenome Journal* | 🔄 Under revision |
-| 2025 | Demographic history & transcontinental genotype-phenotype-environment map of mungbean | *Plant Biotechnology Journal* | 🔄 Under review |
+| 2026 | GWAS resolves a chromosome 7 pigmentation hotspot into two independent loci in mungbean | *The Plant Genome* | 🔄 Under revision [preprint](https://doi.org/10.22541/essoar.15007963/v1)|
+| 2026 | UAV-based HTP for genetic dissection & genomic prediction of seedling vigor in mungbean | *The Plant Phenome Journal* | 🔄 Under revision [preprint](https://doi.org/10.22541/essoar.15005308/v1) |
+| 2025 | Demographic history & transcontinental genotype-phenotype-environment map of mungbean | *Plant Biotechnology Journal* | 🔄 Under review [preprint](https://doi.org/10.1101/2025.10.16.682767)|
 | 2024 | Genetics, genomics, and breeding of black gram | *Frontiers in Plant Science* | ✅ [Published](https://doi.org/10.3389/fpls.2023.1273363) |
 | 2023 | Global status of vegetable soybean | *Plants* | ✅ [Published](https://doi.org/10.3390/plants12030609) |
 
