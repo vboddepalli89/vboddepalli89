@@ -37,7 +37,7 @@ UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction 
 ### 🌸 Mungbean Color GWAS
 GWAS, conditional and multivariate analyses, and LD and haplotype analysis of seven pigmentation and pod traits. Code will be released on publication.
 > **"Genome-wide association mapping resolves a chromosome 7 pigmentation hotspot into two genetically independent loci in mungbean"**
-> *The Plant Genome*, under revision
+> *The Plant Genome*, under revision · [preprint](https://doi.org/10.22541/essoar.15007963/v1)
 
 ---
 
