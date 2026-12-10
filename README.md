@@ -27,7 +27,7 @@ R pipelines for GWAS and genomic prediction of seed size, shape and weight.
 ### 🫛 [Image-Based Pod Phenotyping](https://github.com/vboddepalli89/Image-based-pod-phenotyping)
 R scripts for image-based pod trait analysis, multi-model GWAS and rrBLUP genomic prediction.
 > **"Image-based high-throughput phenotyping enables genetic analyses of pod morphological traits in mung bean"**
-> *G3: Genes|Genomes|Genetics* (2026), conditionally accepted · [preprint](https://doi.org/10.1101/2025.11.06.687031)
+> *G3: Genes|Genomes|Genetics* 16(6): jkag106 (2026) · [doi:10.1093/g3journal/jkag106](https://doi.org/10.1093/g3journal/jkag106)
 
 ### 🚁 [Mungbean Seedling Vigor Phenomics](https://github.com/vboddepalli89/Mungbean-Seedling-Vigor-Phenomics)
 UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction of early seedling vigor.
