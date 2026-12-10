@@ -32,7 +32,7 @@ R scripts for image-based pod trait analysis, multi-model GWAS and rrBLUP genomi
 ### 🚁 [Mungbean Seedling Vigor Phenomics](https://github.com/vboddepalli89/Mungbean-Seedling-Vigor-Phenomics)
 UAV-RGB trait extraction, spatial modeling (SpATS), GWAS and genomic prediction of early seedling vigor.
 > **"UAV-based high-throughput phenotyping enables genetic dissection and genomic prediction of early seedling vigor in mungbean"**
-> *The Plant Phenome Journal*, under revision
+> *The Plant Phenome Journal*, under revision · [preprint](https://doi.org/10.22541/essoar.15005308/v1)
 
 ---
 
