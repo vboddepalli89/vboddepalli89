@@ -2,7 +2,7 @@
 
 **Plant Breeder | Quantitative Genetics | GWAS, Genomic Prediction & Phenomics | Mungbean Improvement**
 
-Plant breeder with ~12 years of experience applying quantitative genetics, genomics and phenomics to legume crop improvement across South Asia and the USA. I recently completed my PhD in Plant Breeding at Iowa State University and am now a Predoctoral Research Associate in Dr. Arti Singh's lab. My research combines GWAS and genomic prediction on 372 mungbean genotypes (~30K SNPs) with UAV and AI-based image phenotyping to dissect complex traits such as seed and pod morphology, seedling vigor and pigmentation.
+Plant breeder with ~12 years of experience applying quantitative genetics, genomics and phenomics to legume crop improvement across South Asia and the USA. I recently completed my PhD in Plant Breeding at Iowa State University and am now a Postdoctoral Research Associate in Dr. Arti Singh's lab. My research combines GWAS and genomic prediction on 372 mungbean genotypes (~30K SNPs) with UAV and AI-based image phenotyping to dissect complex traits such as seed and pod morphology, seedling vigor and pigmentation.
 
 ---
 
